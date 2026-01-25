@@ -1,4 +1,4 @@
-# UnLegitSkidder-Team
+# UnLegitSkidder Team
 
 **Innovating at the Edge of Technology.**
 
